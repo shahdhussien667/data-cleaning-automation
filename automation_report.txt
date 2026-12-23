@@ -1,0 +1,11 @@
+=== AUTOMATED DATA CLEANING & REPORTING SUMMARY ===
+Source File: raw_data.csv
+Raw Shape: 1218 rows x 2 columns
+Cleaned Shape: 1218 rows x 2 columns
+Duplicate Rows Removed: 0
+Missing Values Before: 43
+Missing Values After: 0
+
+--- Numeric Summary ---
+             count     mean    min     max
+dcoilwtico  1218.0  67.6827  26.19  110.62
